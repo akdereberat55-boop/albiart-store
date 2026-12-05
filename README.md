@@ -4,9 +4,9 @@ This update keeps the existing homepage design and styling intact.
 
 Changes:
 - Homepage product cards now point to local Albi Art product pages instead of directly to Etsy.
-- 44 individual product pages were added under /products/.
+- 61 individual product pages were added under /products/.
 - Each product page has its own title, meta description, canonical URL, Open Graph data and Product structured data.
-- sitemap.xml now contains the homepage plus all 44 product URLs.
+- sitemap.xml now contains the homepage plus all 61 product URLs.
 - robots.txt continues to reference the sitemap.
 
 Deploy:
