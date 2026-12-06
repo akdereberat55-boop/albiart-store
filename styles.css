@@ -24,3 +24,45 @@
     display: none !important;
   }
 }
+
+
+/* ALBI ART: typography and spacing refinement */
+.announcement { font-size: 12px; }
+.brand-sub { font-size: 9px; }
+.nav { font-size: 14px; }
+.header-cta { font-size: 13px; }
+.eyebrow { font-size: 11px; }
+.text-link { font-size: 13px; }
+.button { font-size: 13px; }
+.filter { font-size: 12px; }
+.shop-pill { font-size: 11px; }
+.product-meta { font-size: 11px; }
+.category-card small { font-size: 13px; }
+.category-card b { font-size: 12px; }
+.value strong { font-size: 11px; }
+.value p { font-size: 15px; line-height: 1.65; }
+.review-grid figcaption { font-size: 12px; }
+.story-copy p:not(.eyebrow) { font-size: 18px; line-height: 1.65; }
+.footer-brand p { font-size: 14px; line-height: 1.6; }
+.footer-links { font-size: 13px; }
+.copyright { font-size: 11px; }
+
+/* Reduce the excess gap below the intro section on desktop */
+@media (min-width: 651px) {
+  .intro { padding-bottom: 55px; }
+}
+
+/* Keep mobile text comfortably readable without changing product titles */
+@media (max-width: 650px) {
+  .announcement { font-size: 11px; }
+  .brand-sub { font-size: 9px; }
+  .eyebrow { font-size: 10px; }
+  .text-link, .button { font-size: 12px; }
+  .filter { font-size: 12px; }
+  .category-card small { font-size: 13px; }
+  .value p { font-size: 15px; }
+  .story-copy p:not(.eyebrow) { font-size: 16px; }
+  .footer-brand p { font-size: 13px; }
+  .footer-links { font-size: 13px; }
+  .copyright { font-size: 11px; }
+}
