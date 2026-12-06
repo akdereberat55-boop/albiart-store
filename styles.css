@@ -77,3 +77,16 @@
     padding-top: 10px;
   }
 }
+
+
+/* ALBI ART: stronger mobile spacing correction */
+@media screen and (max-width: 650px) {
+  .section.intro {
+    padding-bottom: 0 !important;
+    row-gap: 15px !important;
+  }
+  .section.shop-section {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+}
