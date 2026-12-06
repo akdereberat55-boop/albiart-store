@@ -66,3 +66,14 @@
   .footer-links { font-size: 13px; }
   .copyright { font-size: 11px; }
 }
+
+
+/* ALBI ART: tighten intro-to-collection spacing on mobile */
+@media (max-width: 650px) {
+  .intro {
+    padding-bottom: 30px;
+  }
+  .shop-section {
+    padding-top: 10px;
+  }
+}
